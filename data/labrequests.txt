@@ -1,0 +1,35 @@
+LR001|U019|U079|A001|LAB_TEST|Requested at consultation.|COMPLETED|2026-07-14|W010|Results within normal limits.|2026-07-15
+LR002|U016|U062|A002|XRAY|Requested at consultation.|COMPLETED|2026-08-10|W011|No acute abnormality identified.|2026-08-11
+LR003|U008|U053|A008|LAB_TEST|Requested at consultation.|COMPLETED|2026-09-03|W010|Results within normal limits.|2026-09-04
+LR004|U006|U055|A011|IMAGING|Requested at consultation.|PENDING|2026-07-10|W012||
+LR005|U016|U058|A015|LAB_TEST|Requested at consultation.|COMPLETED|2026-06-10|W010|Results within normal limits.|2026-06-11
+LR006|U008|U062|A018|XRAY|Requested at consultation.|COMPLETED|2026-08-04|W012|No acute abnormality identified.|2026-08-05
+LR007|U007|U058|A024|XRAY|Requested at consultation.|COMPLETED|2026-05-27|W012|No acute abnormality identified.|2026-05-28
+LR008|U008|U090|A025|LAB_TEST|Requested at consultation.|COMPLETED|2026-08-10|W010|Results within normal limits.|2026-08-11
+LR009|U022|U060|A026|XRAY|Requested at consultation.|PENDING|2026-07-12|W012||
+LR010|U002|U061|A029|IMAGING|Requested at consultation.|SCHEDULED|2026-07-13|W011||
+LR011|U014|U060|A030|LAB_TEST|Requested at consultation.|SCHEDULED|2026-06-26|W010||
+LR012|U013|U055|A034|LAB_TEST|Requested at consultation.|COMPLETED|2026-05-10|W010|Results within normal limits.|2026-05-11
+LR013|U013|U061|A037|LAB_TEST|Requested at consultation.|COMPLETED|2026-08-24|W010|Results within normal limits.|2026-08-25
+LR014|U020|U062|A038|LAB_TEST|Requested at consultation.|COMPLETED|2026-08-23|W010|Results within normal limits.|2026-08-24
+LR015|U019|U057|A039|XRAY|Requested at consultation.|COMPLETED|2026-04-19|W012|No acute abnormality identified.|2026-04-20
+LR016|U026|U084|A043|LAB_TEST|Requested at consultation.|COMPLETED|2026-04-18|W010|Results within normal limits.|2026-04-19
+LR017|U006|U062|A044|XRAY|Requested at consultation.|COMPLETED|2026-08-27|W012|No acute abnormality identified.|2026-08-28
+LR018|U004|U085|A049|LAB_TEST|Requested at consultation.|COMPLETED|2026-07-30|W010|Results within normal limits.|2026-07-31
+LR019|U016|U062|A051|LAB_TEST|Requested at consultation.|COMPLETED|2026-05-31|W010|Results within normal limits.|2026-06-01
+LR020|U006|U085|A052|XRAY|Requested at consultation.|COMPLETED|2026-07-14|W012|No acute abnormality identified.|2026-07-15
+LR021|U024|U053|A054|XRAY|Requested at consultation.|COMPLETED|2026-08-09|W012|No acute abnormality identified.|2026-08-10
+LR022|U012|U066|A055|IMAGING|Requested at consultation.|COMPLETED|2026-04-23|W011|No acute abnormality identified.|2026-04-24
+LR023|U019|U057|A056|LAB_TEST|Requested at consultation.|COMPLETED|2026-05-04|W010|Results within normal limits.|2026-05-05
+LR024|U004|U082|A061|IMAGING|Requested at consultation.|SCHEDULED|2026-05-27|W011||
+LR025|U016|U053|A063|IMAGING|Requested at consultation.|COMPLETED|2026-05-10|W012|No acute abnormality identified.|2026-05-11
+LR026|U008|U060|A066|LAB_TEST|Requested at consultation.|COMPLETED|2026-06-03|W010|Results within normal limits.|2026-06-04
+LR027|U006|U056|A067|XRAY|Requested at consultation.|COMPLETED|2026-08-14|W012|No acute abnormality identified.|2026-08-15
+LR028|U002|U062|A071|LAB_TEST|Requested at consultation.|PENDING|2026-07-30|W010||
+LR029|U026|U061|A074|IMAGING|Requested at consultation.|COMPLETED|2026-08-18|W012|No acute abnormality identified.|2026-08-19
+LR030|U025|U059|A077|LAB_TEST|Requested at consultation.|COMPLETED|2026-07-22|W010|Results within normal limits.|2026-07-23
+LR031|U015|U084|A079|IMAGING|Requested at consultation.|COMPLETED|2026-07-27|W012|No acute abnormality identified.|2026-07-28
+LR032|U007|U057|A081|IMAGING|Requested at consultation.|COMPLETED|2026-08-05|W012|No acute abnormality identified.|2026-08-06
+LR033|U014|U080|A088|LAB_TEST|Requested at consultation.|COMPLETED|2026-08-21|W010|Results within normal limits.|2026-08-22
+LR034|U027|U056|A089|LAB_TEST|Requested at consultation.|COMPLETED|2026-04-17|W010|Results within normal limits.|2026-04-18
+LR035|U007|U058|A090|LAB_TEST|Requested at consultation.|SCHEDULED|2026-08-03|W010||

@@ -1,0 +1,12 @@
+W001|Consultation Room 1|CONSULTATION_ROOM|6|true|Level 1 - East
+W002|Consultation Room 2|CONSULTATION_ROOM|6|true|Level 1 - East
+W003|Consultation Room 3|CONSULTATION_ROOM|6|true|Level 1 - West
+W004|Consultation Room 4|CONSULTATION_ROOM|6|true|Level 2 - West
+W005|Emergency Ward|INPATIENT_WARD|20|true|Level 1 - Emergency
+W006|Cardiology Ward|INPATIENT_WARD|16|true|Level 3 - North
+W007|Paediatric Ward|INPATIENT_WARD|14|true|Level 3 - South
+W008|Surgical Ward|INPATIENT_WARD|18|true|Level 4 - North
+W009|Maternity Ward|INPATIENT_WARD|12|true|Level 4 - South
+W010|Central Laboratory|LAB|8|true|Level 0 - Diagnostics
+W011|X-Ray Room 1|IMAGING_ROOM|4|true|Level 0 - Imaging
+W012|MRI / CT Suite|IMAGING_ROOM|4|true|Level 0 - Imaging

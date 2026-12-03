@@ -1,0 +1,12 @@
+CT001|W007|B050|Terminal clean and re-make bed PW-14|PENDING||2026-09-19||
+CT002|W008|B068|Terminal clean and re-make bed SW-18|PENDING||2026-09-19||
+CT003|W009|B080|Terminal clean and re-make bed MW-12|PENDING||2026-09-19||
+CT004|W001||Daily clean and restock - Consultation Room 1|PENDING||2026-09-19||
+CT005|W002||Daily clean and restock - Consultation Room 2|PENDING||2026-09-19||
+CT006|W003||Daily clean and restock - Consultation Room 3|PENDING||2026-09-19||
+CT007|W004||Daily clean and restock - Consultation Room 4|PENDING||2026-09-19||
+CT008|W005||Floor clean and waste round - Emergency Ward|PENDING||2026-09-19||
+CT009|W006||Floor clean and waste round - Cardiology Ward|PENDING||2026-09-19||
+CT010|W007||Floor clean and waste round - Paediatric Ward|PENDING||2026-09-19||
+CT011|W008||Floor clean and waste round - Surgical Ward|PENDING||2026-09-19||
+CT012|W009||Floor clean and waste round - Maternity Ward|PENDING||2026-09-19||

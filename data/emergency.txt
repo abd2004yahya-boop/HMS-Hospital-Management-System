@@ -1,0 +1,8 @@
+E001|U075|U019|2026-09-08|09:01|CRITICAL|IN_TREATMENT|Chest pain radiating to left arm|B001
+E002|U085|U018|2026-09-08|20:53|CRITICAL|IN_TREATMENT|Severe shortness of breath|B002
+E003|U054|U019|2026-09-08|08:16|URGENT|IN_TREATMENT|Road traffic accident - suspected fracture|B003
+E004|U056|U018|2026-09-08|15:22|URGENT|IN_TREATMENT|High fever and confusion|B004
+E005|U064||2026-09-08|11:21|URGENT|WAITING|Persistent abdominal pain|
+E006|U072||2026-09-08|15:26|NORMAL|WAITING|Deep laceration to forearm|
+E007|U076||2026-09-08|17:08|NORMAL|WAITING|Sudden severe headache|
+E008|U056||2026-09-08|08:32|NORMAL|WAITING|Allergic reaction with facial swelling|

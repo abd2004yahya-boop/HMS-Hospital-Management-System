@@ -1,0 +1,72 @@
+PR001|A001|U079|U019|Ibuprofen 400mg|1 tablet|Three times daily after food|26|Complete the full course as directed.|2026-07-14
+PR002|A004|U068|U012|Cetirizine 10mg|1 tablet|Once at night|18|Complete the full course as directed.|2026-09-01
+PR003|A005|U053|U023|Ibuprofen 400mg|1 tablet|Three times daily after food|24|Complete the full course as directed.|2026-08-21
+PR004|A007|U089|U012|Amoxicillin 500mg|1 tablet|Three times daily|28|Complete the full course as directed.|2026-05-22
+PR005|A009|U057|U016|Cetirizine 10mg|1 tablet|Once at night|19|Complete the full course as directed.|2026-07-27
+PR006|A011|U055|U006|Metformin 500mg|1 tablet|Twice daily with food|24|Complete the full course as directed.|2026-07-10
+PR007|A012|U056|U007|Metformin 500mg|1 tablet|Twice daily with food|23|Complete the full course as directed.|2026-04-15
+PR008|A013|U069|U017|Ibuprofen 400mg|1 tablet|Three times daily after food|17|Complete the full course as directed.|2026-08-21
+PR009|A014|U055|U024|Ibuprofen 400mg|1 tablet|Three times daily after food|16|Complete the full course as directed.|2026-08-21
+PR010|A016|U068|U027|Metformin 500mg|1 tablet|Twice daily with food|14|Complete the full course as directed.|2026-08-08
+PR011|A017|U056|U019|Atorvastatin 20mg|1 tablet|Once at night|6|Complete the full course as directed.|2026-05-15
+PR012|A019|U090|U014|Omeprazole 20mg|1 capsule|Once each morning|23|Complete the full course as directed.|2026-04-23
+PR013|A021|U061|U023|Metformin 500mg|1 tablet|Twice daily with food|14|Complete the full course as directed.|2026-07-05
+PR014|A022|U090|U024|Metformin 500mg|1 tablet|Twice daily with food|21|Complete the full course as directed.|2026-04-17
+PR015|A023|U059|U024|Cetirizine 10mg|1 tablet|Once at night|18|Complete the full course as directed.|2026-07-29
+PR016|A024|U058|U007|Metformin 500mg|1 tablet|Twice daily with food|29|Complete the full course as directed.|2026-05-27
+PR017|A025|U090|U008|Amoxicillin 500mg|1 tablet|Three times daily|12|Complete the full course as directed.|2026-08-10
+PR018|A026|U060|U022|Paracetamol 1g|1 tablet|Every 6 hours as needed|27|Complete the full course as directed.|2026-07-12
+PR019|A029|U061|U002|Salbutamol inhaler|2 puffs|When required|20|Complete the full course as directed.|2026-07-13
+PR020|A030|U060|U014|Atorvastatin 20mg|1 tablet|Once at night|14|Complete the full course as directed.|2026-06-26
+PR021|A031|U055|U024|Salbutamol inhaler|2 puffs|When required|17|Complete the full course as directed.|2026-05-18
+PR022|A032|U054|U007|Metformin 500mg|1 tablet|Twice daily with food|16|Complete the full course as directed.|2026-06-06
+PR023|A033|U057|U020|Paracetamol 1g|1 tablet|Every 6 hours as needed|14|Complete the full course as directed.|2026-06-21
+PR024|A034|U055|U013|Omeprazole 20mg|1 capsule|Once each morning|9|Complete the full course as directed.|2026-05-10
+PR025|A035|U060|U004|Paracetamol 1g|1 tablet|Every 6 hours as needed|28|Complete the full course as directed.|2026-06-29
+PR026|A036|U054|U012|Omeprazole 20mg|1 capsule|Once each morning|22|Complete the full course as directed.|2026-07-10
+PR027|A038|U062|U020|Atorvastatin 20mg|1 tablet|Once at night|15|Complete the full course as directed.|2026-08-23
+PR028|A039|U057|U019|Ibuprofen 400mg|1 tablet|Three times daily after food|7|Complete the full course as directed.|2026-04-19
+PR029|A040|U073|U007|Omeprazole 20mg|1 capsule|Once each morning|20|Complete the full course as directed.|2026-07-08
+PR030|A041|U062|U028|Atorvastatin 20mg|1 tablet|Once at night|29|Complete the full course as directed.|2026-06-27
+PR031|A042|U054|U015|Salbutamol inhaler|2 puffs|When required|17|Complete the full course as directed.|2026-08-18
+PR032|A043|U084|U026|Paracetamol 1g|1 tablet|Every 6 hours as needed|23|Complete the full course as directed.|2026-04-18
+PR033|A044|U062|U006|Salbutamol inhaler|2 puffs|When required|10|Complete the full course as directed.|2026-08-27
+PR034|A048|U053|U025|Metformin 500mg|1 tablet|Twice daily with food|19|Complete the full course as directed.|2026-05-11
+PR035|A049|U085|U004|Paracetamol 1g|1 tablet|Every 6 hours as needed|22|Complete the full course as directed.|2026-07-30
+PR036|A050|U057|U013|Paracetamol 1g|1 tablet|Every 6 hours as needed|25|Complete the full course as directed.|2026-08-02
+PR037|A051|U062|U016|Cetirizine 10mg|1 tablet|Once at night|22|Complete the full course as directed.|2026-05-31
+PR038|A052|U085|U006|Salbutamol inhaler|2 puffs|When required|8|Complete the full course as directed.|2026-07-14
+PR039|A053|U060|U026|Amoxicillin 500mg|1 tablet|Three times daily|11|Complete the full course as directed.|2026-04-22
+PR040|A054|U053|U024|Cetirizine 10mg|1 tablet|Once at night|20|Complete the full course as directed.|2026-08-09
+PR041|A055|U066|U012|Metformin 500mg|1 tablet|Twice daily with food|6|Complete the full course as directed.|2026-04-23
+PR042|A056|U057|U019|Metformin 500mg|1 tablet|Twice daily with food|21|Complete the full course as directed.|2026-05-04
+PR043|A057|U060|U007|Ibuprofen 400mg|1 tablet|Three times daily after food|15|Complete the full course as directed.|2026-06-28
+PR044|A058|U079|U026|Amoxicillin 500mg|1 tablet|Three times daily|7|Complete the full course as directed.|2026-05-01
+PR045|A059|U057|U008|Omeprazole 20mg|1 capsule|Once each morning|15|Complete the full course as directed.|2026-08-07
+PR046|A060|U056|U007|Amoxicillin 500mg|1 tablet|Three times daily|10|Complete the full course as directed.|2026-07-02
+PR047|A061|U082|U004|Cetirizine 10mg|1 tablet|Once at night|10|Complete the full course as directed.|2026-05-27
+PR048|A062|U056|U015|Cetirizine 10mg|1 tablet|Once at night|29|Complete the full course as directed.|2026-08-27
+PR049|A063|U053|U016|Ibuprofen 400mg|1 tablet|Three times daily after food|16|Complete the full course as directed.|2026-05-10
+PR050|A065|U057|U017|Metformin 500mg|1 tablet|Twice daily with food|10|Complete the full course as directed.|2026-05-02
+PR051|A066|U060|U008|Cetirizine 10mg|1 tablet|Once at night|16|Complete the full course as directed.|2026-06-03
+PR052|A067|U056|U006|Ibuprofen 400mg|1 tablet|Three times daily after food|5|Complete the full course as directed.|2026-08-14
+PR053|A068|U058|U015|Ibuprofen 400mg|1 tablet|Three times daily after food|19|Complete the full course as directed.|2026-08-10
+PR054|A069|U060|U030|Ibuprofen 400mg|1 tablet|Three times daily after food|28|Complete the full course as directed.|2026-06-18
+PR055|A070|U070|U007|Cetirizine 10mg|1 tablet|Once at night|28|Complete the full course as directed.|2026-08-29
+PR056|A072|U061|U017|Paracetamol 1g|1 tablet|Every 6 hours as needed|9|Complete the full course as directed.|2026-05-11
+PR057|A073|U079|U006|Metformin 500mg|1 tablet|Twice daily with food|20|Complete the full course as directed.|2026-07-21
+PR058|A075|U054|U016|Atorvastatin 20mg|1 tablet|Once at night|26|Complete the full course as directed.|2026-04-15
+PR059|A076|U072|U020|Atorvastatin 20mg|1 tablet|Once at night|29|Complete the full course as directed.|2026-08-10
+PR060|A077|U059|U025|Paracetamol 1g|1 tablet|Every 6 hours as needed|8|Complete the full course as directed.|2026-07-22
+PR061|A078|U061|U029|Omeprazole 20mg|1 capsule|Once each morning|7|Complete the full course as directed.|2026-08-27
+PR062|A079|U084|U015|Atorvastatin 20mg|1 tablet|Once at night|22|Complete the full course as directed.|2026-07-27
+PR063|A080|U061|U013|Atorvastatin 20mg|1 tablet|Once at night|7|Complete the full course as directed.|2026-08-15
+PR064|A082|U058|U029|Amoxicillin 500mg|1 tablet|Three times daily|17|Complete the full course as directed.|2026-05-27
+PR065|A083|U061|U018|Ibuprofen 400mg|1 tablet|Three times daily after food|27|Complete the full course as directed.|2026-09-01
+PR066|A084|U056|U025|Atorvastatin 20mg|1 tablet|Once at night|24|Complete the full course as directed.|2026-08-24
+PR067|A085|U067|U007|Ibuprofen 400mg|1 tablet|Three times daily after food|19|Complete the full course as directed.|2026-06-07
+PR068|A086|U055|U008|Ibuprofen 400mg|1 tablet|Three times daily after food|27|Complete the full course as directed.|2026-09-03
+PR069|A087|U056|U029|Cetirizine 10mg|1 tablet|Once at night|12|Complete the full course as directed.|2026-05-20
+PR070|A088|U080|U014|Omeprazole 20mg|1 capsule|Once each morning|20|Complete the full course as directed.|2026-08-21
+PR071|A089|U056|U027|Amoxicillin 500mg|1 tablet|Three times daily|29|Complete the full course as directed.|2026-04-17
+PR072|A090|U058|U007|Salbutamol inhaler|2 puffs|When required|15|Complete the full course as directed.|2026-08-03

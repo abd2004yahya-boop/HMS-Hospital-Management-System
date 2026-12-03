@@ -1,0 +1,6 @@
+IN001|None|0.0|true
+IN002|MediShield|0.2|true
+IN003|Great Eastern|0.15|true
+IN004|AIA Health|0.15|true
+IN005|Prudential Care|0.1|true
+IN006|Allianz Medical|0.12|true

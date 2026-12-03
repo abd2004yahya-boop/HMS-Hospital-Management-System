@@ -1,0 +1,38 @@
+N001|U082|APPOINTMENT|Appointment today at 09:00|2026-09-08|03:28|false|AP091
+N002|U029|APPOINTMENT|Clinic appointment at 09:00|2026-09-08|03:28|false|AP091
+N003|U071|APPOINTMENT|Appointment today at 09:30|2026-09-08|03:28|false|AP092
+N004|U004|APPOINTMENT|Clinic appointment at 09:30|2026-09-08|03:28|false|AP092
+N005|U068|APPOINTMENT|Appointment today at 10:00|2026-09-08|03:28|false|AP093
+N006|U024|APPOINTMENT|Clinic appointment at 10:00|2026-09-08|03:28|false|AP093
+N007|U057|APPOINTMENT|Appointment today at 10:30|2026-09-08|03:28|false|AP094
+N008|U015|APPOINTMENT|Clinic appointment at 10:30|2026-09-08|03:28|false|AP094
+N009|U056|APPOINTMENT|Appointment today at 11:00|2026-09-08|03:28|false|AP095
+N010|U022|APPOINTMENT|Clinic appointment at 11:00|2026-09-08|03:28|false|AP095
+N011|U064|APPOINTMENT|Appointment today at 11:30|2026-09-08|03:28|false|AP096
+N012|U019|APPOINTMENT|Clinic appointment at 11:30|2026-09-08|03:28|false|AP096
+N013|U092|APPOINTMENT|Appointment today at 14:00|2026-09-08|03:28|false|AP097
+N014|U027|APPOINTMENT|Clinic appointment at 14:00|2026-09-08|03:28|false|AP097
+N015|U079|RESULT|Lab Test result is now available|2026-09-08|03:28|false|LR001
+N016|U062|RESULT|X-ray result is now available|2026-09-08|03:28|false|LR002
+N017|U053|RESULT|Lab Test result is now available|2026-09-08|03:28|false|LR003
+N018|U058|RESULT|Lab Test result is now available|2026-09-08|03:28|false|LR005
+N019|U062|RESULT|X-ray result is now available|2026-09-08|03:28|false|LR006
+N020|U058|RESULT|X-ray result is now available|2026-09-08|03:28|false|LR007
+N021|U090|RESULT|Lab Test result is now available|2026-09-08|03:28|false|LR008
+N022|U055|RESULT|Lab Test result is now available|2026-09-08|03:28|false|LR012
+N023|U061|RESULT|Lab Test result is now available|2026-09-08|03:28|false|LR013
+N024|U062|RESULT|Lab Test result is now available|2026-09-08|03:28|false|LR014
+N025|U057|RESULT|X-ray result is now available|2026-09-08|03:28|false|LR015
+N026|U058|BILLING|Outstanding bill of RM 95.62|2026-09-08|03:28|false|B003
+N027|U089|BILLING|Outstanding bill of RM 174.24|2026-09-08|03:28|false|B007
+N028|U057|BILLING|Outstanding bill of RM 121.00|2026-09-08|03:28|false|B009
+N029|U056|BILLING|Outstanding bill of RM 187.00|2026-09-08|03:28|false|B012
+N030|U055|BILLING|Outstanding bill of RM 270.00|2026-09-08|03:28|false|B014
+N031|U068|BILLING|Outstanding bill of RM 125.84|2026-09-08|03:28|false|B016
+N032|U056|BILLING|Outstanding bill of RM 233.75|2026-09-08|03:28|false|B017
+N033|U090|BILLING|Outstanding bill of RM 225.00|2026-09-08|03:28|false|B019
+N034|U061|BILLING|Outstanding bill of RM 90.00|2026-09-08|03:28|false|B021
+N035|U059|BILLING|Outstanding bill of RM 300.00|2026-09-08|03:28|false|B023
+N036|U060|BILLING|Outstanding bill of RM 144.00|2026-09-08|03:28|false|B026
+N037|U019|EMERGENCY|CRITICAL: Waleed Barakat - Chest pain radiating to left arm|2026-09-08|03:28|false|E001
+N038|U018|EMERGENCY|CRITICAL: Hadi Darwish - Severe shortness of breath|2026-09-08|03:28|false|E002

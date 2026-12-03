@@ -1,0 +1,16 @@
+D001|Cardiology|Provides diagnosis and treatment for heart and cardiovascular conditions.|U003
+D002|Orthopaedics|Provides diagnosis and treatment for bones, joints, and musculoskeletal conditions.|U003
+D003|Paediatrics|Provides medical care and treatment for infants, children, and adolescents.|U003
+D004|General Medicine|Provides general medical assessment, diagnosis, and treatment.|U003
+D005|Emergency Medicine|Provides emergency medical care and treatment for patients with urgent and life-threatening conditions.|U003
+D006|Radiology|Provides diagnostic imaging services such as X-rays and other medical imaging examinations.|U003
+D007|Laboratory|Provides laboratory testing services to support diagnosis and monitoring of patients.|U003
+D008|Dental|Provides dental examinations, diagnosis and treatment for oral and dental conditions.|U003
+D009|Physiotherapy|Provides assessment and rehabilitation services to improve movement, mobility and physical function.|U003
+D010|General Surgery|Provides surgical diagnosis, treatment and post-operative care for patients.|U003
+D011|Obstetrics & Gynaecology|Provides medical care for pregnancy, childbirth and women's reproductive health.|U003
+D012|Dermatology|Provides diagnosis and treatment for skin, hair and nail conditions.|U003
+D013|Ophthalmology|Provides eye examinations, diagnosis and treatment for eye-related conditions.|U003
+D014|Psychiatry|Provides diagnosis and treatment for mental health and behavioural conditions.|U003
+D015|ENT|Provides diagnosis and treatment for ear, nose, throat, head and neck conditions.|U003
+D016|Urology|Provides diagnosis and treatment for conditions affecting the urinary system and male reproductive system.|U003

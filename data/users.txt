@@ -1,0 +1,92 @@
+U001|AdminStaff|admin|admin123|System Administrator|admin@apumedical.edu.my|+60312345678|true
+U002|Doctor|fady|fady123|Dr.Fady|fady@apumedical.edu.my|60123456781|true|D011||U003
+U003|MedicalManager|yaya|yaya123|Mr. Yaya|yaya@apumedical.edu.my|+60123456782|true|D003
+U004|Doctor|ahmed|ahmed123|Dr. Ahmed Salem|ahmed@apumedical.edu.my|+60123456784|true|D001|Cardiology|U003
+U005|MedicalManager|kelwin|kelwin123|Mr.Kelwin|kelwin@apumedical.edu.my|+60123456786|true|D002
+U006|Doctor|omar|omar123|Dr. Omar Khalid|omar@apumedical.edu.my|+60123456787|true|D002|Orthopaedics|U005
+U007|Doctor|mohammed|mohammed123|Dr. Mohammed|mohammed@apumedical.edu.my|+60123456788|true|D003|Paediatrics|U003
+U008|Doctor|sami|sami123|Dr. Sami|sami@apumedical.edu.my|+60123456789|true|D004|General Medicine|U003
+U009|MedicalManager|noura|noura123|Ms. Noura Hassan|noura@apumedical.edu.my|+6012400100|true|D001
+U010|MedicalManager|tariq|tariq123|Mr. Tariq Aziz|tariq@apumedical.edu.my|+6012400101|true|D002
+U011|MedicalManager|lina|lina123|Ms. Lina Farouk|lina@apumedical.edu.my|+6012400102|true|D003
+U012|Doctor|kareem|kareem123|Dr. Kareem Nabil|kareem@apumedical.edu.my|+6012500100|true|D001|Cardiology|U003
+U013|Doctor|yusuf|yusuf123|Dr. Yusuf Adel|yusuf@apumedical.edu.my|+6012500101|true|D001|Cardiology|U005
+U014|Doctor|hana|hana123|Dr. Hana Mansour|hana@apumedical.edu.my|+6012500102|true|D002|Orthopaedics|U009
+U015|Doctor|bilal|bilal123|Dr. Bilal Rashid|bilal@apumedical.edu.my|+6012500103|true|D002|Orthopaedics|U010
+U016|Doctor|maryam|maryam123|Dr. Maryam Saleh|maryam@apumedical.edu.my|+6012500104|true|D003|Paediatrics|U011
+U017|Doctor|nader|nader123|Dr. Nader Kamal|nader@apumedical.edu.my|+6012500105|true|D004|General Medicine|U003
+U018|Doctor|salma|salma123|Dr. Salma Idris|salma@apumedical.edu.my|+6012500106|true|D005|Emergency Medicine|U005
+U019|Doctor|faris|faris123|Dr. Faris Zaki|faris@apumedical.edu.my|+6012500107|true|D005|Emergency Medicine|U009
+U020|Doctor|rania|rania123|Dr. Rania Habib|rania@apumedical.edu.my|+6012500108|true|D006|Radiology|U010
+U021|Doctor|jamal|jamal123|Dr. Jamal Othman|jamal@apumedical.edu.my|+6012500109|true|D007|Laboratory|U011
+U022|Doctor|dina|dina123|Dr. Dina Shakir|dina@apumedical.edu.my|+6012500110|true|D008|Dental|U003
+U023|Doctor|khalid|khalid123|Dr. Khalid Amin|khalid@apumedical.edu.my|+6012500111|true|D009|Physiotherapy|U005
+U024|Doctor|amina|amina123|Dr. Amina Yusra|amina@apumedical.edu.my|+6012500112|true|D010|General Surgery|U009
+U025|Doctor|zaid|zaid123|Dr. Zaid Munir|zaid@apumedical.edu.my|+6012500113|true|D011|Obstetrics & Gynaecology|U010
+U026|Doctor|laila|laila123|Dr. Laila Sami|laila@apumedical.edu.my|+6012500114|true|D012|Dermatology|U011
+U027|Doctor|hakim|hakim123|Dr. Hakim Rauf|hakim@apumedical.edu.my|+6012500115|true|D013|Ophthalmology|U003
+U028|Doctor|sana|sana123|Dr. Sana Iqbal|sana@apumedical.edu.my|+6012500116|true|D014|Psychiatry|U005
+U029|Doctor|adel|adel123|Dr. Adel Barakat|adel@apumedical.edu.my|+6012500117|true|D015|ENT|U009
+U030|Doctor|nabil|nabil123|Dr. Nabil Qasim|nabil@apumedical.edu.my|+6012500118|true|D016|Urology|U010
+U031|Nurse|sara|sara123|Nurse Sara Kamil|sara@apumedical.edu.my|+6012600100|true|D001|W005|Morning
+U032|Nurse|huda|huda123|Nurse Huda Nasser|huda@apumedical.edu.my|+6012600101|true|D002|W006|Morning
+U033|Nurse|aisha|aisha123|Nurse Aisha Talib|aisha@apumedical.edu.my|+6012600102|true|D003|W007|Morning
+U034|Nurse|mona|mona123|Nurse Mona Fadel|mona@apumedical.edu.my|+6012600103|true|D004|W008|Evening
+U035|Nurse|reem|reem123|Nurse Reem Jabir|reem@apumedical.edu.my|+6012600104|true|D005|W009|Evening
+U036|Nurse|nour|nour123|Nurse Nour Sabri|nour@apumedical.edu.my|+6012600105|true|D006|W005|Evening
+U037|Nurse|yara|yara123|Nurse Yara Halim|yara@apumedical.edu.my|+6012600106|true|D007|W006|Night
+U038|Nurse|samir|samir123|Nurse Samir Latif|samir@apumedical.edu.my|+6012600107|true|D008|W007|Night
+U039|Nurse|ibrahim|ibrahim123|Nurse Ibrahim Wael|ibrahim@apumedical.edu.my|+6012600108|true|D009|W008|Morning
+U040|Nurse|basma|basma123|Nurse Basma Rida|basma@apumedical.edu.my|+6012600109|true|D010|W009|Evening
+U041|AdminStaff|reception1|reception1123|Reception - Fatima Noor|reception1@apumedical.edu.my|+6012700100|true
+U042|AdminStaff|reception2|reception2123|Reception - Omar Sadiq|reception2@apumedical.edu.my|+6012700101|true
+U043|AdminStaff|accounts1|accounts1123|Accounting - Layla Amin|accounts1@apumedical.edu.my|+6012700102|true
+U044|AdminStaff|billing1|billing1123|Billing Office - Hassan Tarek|billing1@apumedical.edu.my|+6012700103|true
+U045|AdminStaff|pharmacy1|pharmacy1123|Pharmacy - RamiShadi|pharmacy1@apumedical.edu.my|+6012700104|true
+U046|AdminStaff|labtech1|labtech1123|Laboratory Technician - Nabeel Karim|labtech1@apumedical.edu.my|+6012700105|true
+U047|AdminStaff|radtech1|radtech1123|Radiology Technician - Sundus Fahmi|radtech1@apumedical.edu.my|+6012700106|true
+U048|AdminStaff|wardstaff1|wardstaff1123|Ward Support - Iman Bakr|wardstaff1@apumedical.edu.my|+6012700107|true
+U049|AdminStaff|security1|security1123|Security - Anwar Jalal|security1@apumedical.edu.my|+6012700108|true
+U050|AdminStaff|maint1|maint1123|Maintenance - Sameh Riad|maint1@apumedical.edu.my|+6012700109|true
+U051|AdminStaff|cleaner1|cleaner1123|Housekeeping - Widad Salim|cleaner1@apumedical.edu.my|+6012700110|true
+U052|AdminStaff|support1|support1123|General Support - Rashid Nour|support1@apumedical.edu.my|+6012700111|true
+U053|Patient|ali1|patient123|Ali Mansour|ali1@example.com|+60138023953|true|1976-10-21|Great Eastern|
+U054|Patient|omar2|patient123|Omar Haddad|omar2@example.com|+60139351368|true|1968-12-11|None|
+U055|Patient|yasmin3|patient123|Yasmin Khalil|yasmin3@example.com|+60132596131|true|1998-01-25|Prudential Care|
+U056|Patient|layla4|patient123|Layla Nasser|layla4@example.com|+60134049710|true|2006-11-15|AIA Health|
+U057|Patient|hassan5|patient123|Hassan Aziz|hassan5@example.com|+60136724168|true|2007-06-08|Allianz Medical|
+U058|Patient|fatima6|patient123|Fatima Rahman|fatima6@example.com|+60131741040|true|2000-03-09|AIA Health|
+U059|Patient|karim7|patient123|Karim Saleh|karim7@example.com|+60137443771|true|1974-07-28|None|
+U060|Patient|nadia8|patient123|Nadia Yousef|nadia8@example.com|+60139776414|true|1981-02-04|MediShield|
+U061|Patient|rami9|patient123|Rami Darwish|rami9@example.com|+60133516530|true|1982-02-15|Prudential Care|
+U062|Patient|sana10|patient123|Sana Suleiman|sana10@example.com|+60136038677|true|1982-03-03|Prudential Care|
+U063|Patient|tarek11|patient123|Tarek Barakat|tarek11@example.com|+60138772019|true|1991-09-27|Prudential Care|
+U064|Patient|huda12|patient123|Huda Hamdan|huda12@example.com|+60137653154|true|1984-01-14|Great Eastern|
+U065|Patient|ziad13|patient123|Ziad Mansour|ziad13@example.com|+60136477852|true|2004-10-28|Great Eastern|
+U066|Patient|maha14|patient123|Maha Haddad|maha14@example.com|+60133613176|true|1957-06-25|Great Eastern|
+U067|Patient|sami15|patient123|Sami Khalil|sami15@example.com|+60133088112|true|1971-11-21|None|
+U068|Patient|rana16|patient123|Rana Nasser|rana16@example.com|+60134135432|true|1983-11-14|Allianz Medical|
+U069|Patient|adam17|patient123|Adam Aziz|adam17@example.com|+60137790028|true|1962-03-08|None|
+U070|Patient|salma18|patient123|Salma Rahman|salma18@example.com|+60137076382|true|2003-10-08|Great Eastern|
+U071|Patient|nabil19|patient123|Nabil Saleh|nabil19@example.com|+60131305584|true|1990-11-18|AIA Health|
+U072|Patient|dalia20|patient123|Dalia Yousef|dalia20@example.com|+60139023080|true|1992-09-07|MediShield|
+U073|Patient|fadi21|patient123|Fadi Darwish|fadi21@example.com|+60133404773|true|1999-09-07|Great Eastern|
+U074|Patient|iman22|patient123|Iman Suleiman|iman22@example.com|+60134810407|true|1979-06-05|Allianz Medical|
+U075|Patient|waleed23|patient123|Waleed Barakat|waleed23@example.com|+60132442054|true|1991-07-18|None|
+U076|Patient|rasha24|patient123|Rasha Hamdan|rasha24@example.com|+60135313711|true|1993-04-25|Prudential Care|
+U077|Patient|basel25|patient123|Basel Mansour|basel25@example.com|+60135049602|true|1974-10-07|Prudential Care|
+U078|Patient|lina26|patient123|Lina Haddad|lina26@example.com|+60132603828|true|1974-12-01|Great Eastern|
+U079|Patient|marwan27|patient123|Marwan Khalil|marwan27@example.com|+60138344317|true|1992-03-26|Great Eastern|
+U080|Patient|hala28|patient123|Hala Nasser|hala28@example.com|+60135731480|true|1963-08-19|Prudential Care|
+U081|Patient|ayman29|patient123|Ayman Aziz|ayman29@example.com|+60137826266|true|1990-07-09|AIA Health|
+U082|Patient|noor30|patient123|Noor Rahman|noor30@example.com|+60132076364|true|1987-08-05|AIA Health|
+U083|Patient|jad31|patient123|Jad Saleh|jad31@example.com|+60136625401|true|1959-03-01|None|
+U084|Patient|rima32|patient123|Rima Yousef|rima32@example.com|+60131116719|true|1984-07-19|Great Eastern|
+U085|Patient|hadi33|patient123|Hadi Darwish|hadi33@example.com|+60138737906|true|2005-05-19|Prudential Care|
+U086|Patient|sireen34|patient123|Sireen Suleiman|sireen34@example.com|+60132967854|true|1981-09-18|Prudential Care|
+U087|Patient|amir35|patient123|Amir Barakat|amir35@example.com|+60139666355|true|1961-05-23|MediShield|
+U088|Patient|dana36|patient123|Dana Hamdan|dana36@example.com|+60138135691|true|1968-03-01|Prudential Care|
+U089|Patient|ismail37|patient123|Ismail Mansour|ismail37@example.com|+60131159194|true|1961-02-17|Allianz Medical|
+U090|Patient|zeina38|patient123|Zeina Haddad|zeina38@example.com|+60131495189|true|2007-02-06|None|
+U091|Patient|ghassan39|patient123|Ghassan Khalil|ghassan39@example.com|+60137175506|true|2001-10-09|None|
+U092|Patient|aya40|patient123|Aya Nasser|aya40@example.com|+60133333176|true|1996-07-01|Prudential Care|

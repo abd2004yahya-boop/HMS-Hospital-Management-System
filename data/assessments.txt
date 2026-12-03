@@ -1,0 +1,90 @@
+A001|U079|U019|AT005|AP001|2026-07-14|16|A_NORMAL|BP 115/79, HR 62, Temp 36.4C||Symptoms settling. Medication tolerated without side effects.|Acute upper respiratory infection
+A002|U062|U016|AT004|AP002|2026-08-10|29|B_MILD|BP 147/77, HR 84, Temp 36.3C||Reviewed results with the patient and answered their questions.|Type 2 diabetes, stable
+A003|U058|U022|AT006|AP003|2026-07-29|53|C_MODERATE|BP 108/89, HR 86, Temp 37.5C||Reviewed results with the patient and answered their questions.|Acute upper respiratory infection
+A004|U068|U012|AT002|AP004|2026-09-01|41|C_MODERATE|BP 105/88, HR 87, Temp 36.6C||Patient reports steady improvement since the last visit.|Mild asthma exacerbation
+A005|U053|U023|AT007|AP005|2026-08-21|19|A_NORMAL|BP 133/75, HR 80, Temp 36.2C||Reviewed results with the patient and answered their questions.|Gastro-oesophageal reflux
+A006|U056|U022|AT006|AP006|2026-05-04|60|C_MODERATE|BP 125/81, HR 64, Temp 37.4C||Patient reports steady improvement since the last visit.|Type 2 diabetes, stable
+A007|U089|U012|AT002|AP007|2026-05-22|31|B_MILD|BP 128/89, HR 94, Temp 36.7C||Examination unremarkable. Continue current management.|Post-operative review, healing well
+A008|U053|U008|AT001|AP008|2026-09-03|81|E_CRITICAL|BP 138/86, HR 92, Temp 36.2C||Advised on diet, activity and follow-up in six weeks.|Mild asthma exacerbation
+A009|U057|U016|AT004|AP009|2026-07-27|55|C_MODERATE|BP 142/87, HR 79, Temp 36.9C||Advised on diet, activity and follow-up in six weeks.|Migraine without aura
+A010|U054|U020|AT006|AP010|2026-08-02|5|A_NORMAL|BP 109/67, HR 82, Temp 36.4C||Reviewed results with the patient and answered their questions.|Hypertension, well controlled
+A011|U055|U006|AT003|AP011|2026-07-10|43|C_MODERATE|BP 137/72, HR 96, Temp 37.4C||Advised on diet, activity and follow-up in six weeks.|Mild asthma exacerbation
+A012|U056|U007|AT004|AP012|2026-04-15|87|E_CRITICAL|BP 109/82, HR 72, Temp 36.3C||Examination unremarkable. Continue current management.|Hypertension, well controlled
+A013|U069|U017|AT001|AP013|2026-08-21|13|A_NORMAL|BP 105/74, HR 89, Temp 37.2C||Examination unremarkable. Continue current management.|Acute upper respiratory infection
+A014|U055|U024|AT008|AP014|2026-08-21|65|D_SEVERE|BP 134/88, HR 76, Temp 37.3C||Symptoms settling. Medication tolerated without side effects.|Mechanical lower back pain
+A015|U058|U016|AT004|AP015|2026-06-10|38|B_MILD|BP 113/82, HR 61, Temp 36.8C||Symptoms settling. Medication tolerated without side effects.|Iron deficiency anaemia
+A016|U068|U027|AT011|AP016|2026-08-08|36|B_MILD|BP 145/88, HR 80, Temp 36.3C||Advised on diet, activity and follow-up in six weeks.|Post-operative review, healing well
+A017|U056|U019|AT005|AP017|2026-05-15|31|B_MILD|BP 116/69, HR 71, Temp 37.1C||Symptoms settling. Medication tolerated without side effects.|Seasonal allergic rhinitis
+A018|U062|U008|AT001|AP018|2026-08-04|85|E_CRITICAL|BP 140/76, HR 64, Temp 36.6C||Advised on diet, activity and follow-up in six weeks.|Mechanical lower back pain
+A019|U090|U014|AT003|AP019|2026-04-23|79|D_SEVERE|BP 128/72, HR 82, Temp 37.1C||Symptoms settling. Medication tolerated without side effects.|Hypertension, well controlled
+A020|U055|U020|AT011|AP020|2026-08-29|58|C_MODERATE|BP 105/76, HR 62, Temp 37.2C||Symptoms settling. Medication tolerated without side effects.|Mild asthma exacerbation
+A021|U061|U023|AT007|AP021|2026-07-05|9|A_NORMAL|BP 118/74, HR 77, Temp 36.2C||Symptoms settling. Medication tolerated without side effects.|Mechanical lower back pain
+A022|U090|U024|AT008|AP022|2026-04-17|87|E_CRITICAL|BP 133/68, HR 90, Temp 36.9C||Patient reports steady improvement since the last visit.|Type 2 diabetes, stable
+A023|U059|U024|AT008|AP023|2026-07-29|72|D_SEVERE|BP 146/70, HR 79, Temp 36.4C||Patient reports steady improvement since the last visit.|Mechanical lower back pain
+A024|U058|U007|AT004|AP024|2026-05-27|32|B_MILD|BP 110/81, HR 64, Temp 37.5C||Advised on diet, activity and follow-up in six weeks.|Hypertension, well controlled
+A025|U090|U008|AT001|AP025|2026-08-10|85|E_CRITICAL|BP 128/68, HR 91, Temp 37.4C||Advised on diet, activity and follow-up in six weeks.|Gastro-oesophageal reflux
+A026|U060|U022|AT006|AP026|2026-07-12|81|E_CRITICAL|BP 116/81, HR 80, Temp 36.5C||Examination unremarkable. Continue current management.|Migraine without aura
+A027|U060|U022|AT006|AP027|2026-05-20|36|B_MILD|BP 144/68, HR 78, Temp 36.4C||Examination unremarkable. Continue current management.|Migraine without aura
+A028|U077|U024|AT008|AP028|2026-04-29|14|A_NORMAL|BP 116/67, HR 78, Temp 36.3C||Reviewed results with the patient and answered their questions.|Seasonal allergic rhinitis
+A029|U061|U002|AT009|AP029|2026-07-13|28|B_MILD|BP 112/74, HR 62, Temp 36.4C||Patient reports steady improvement since the last visit.|Post-operative review, healing well
+A030|U060|U014|AT003|AP030|2026-06-26|44|C_MODERATE|BP 145/78, HR 95, Temp 36.4C||Advised on diet, activity and follow-up in six weeks.|Post-operative review, healing well
+A031|U055|U024|AT008|AP031|2026-05-18|13|A_NORMAL|BP 123/65, HR 96, Temp 37.2C||Advised on diet, activity and follow-up in six weeks.|Type 2 diabetes, stable
+A032|U054|U007|AT004|AP032|2026-06-06|18|A_NORMAL|BP 126/81, HR 88, Temp 36.4C||Advised on diet, activity and follow-up in six weeks.|Mechanical lower back pain
+A033|U057|U020|AT003|AP033|2026-06-21|68|D_SEVERE|BP 137/84, HR 97, Temp 36.6C||Symptoms settling. Medication tolerated without side effects.|Mild asthma exacerbation
+A034|U055|U013|AT002|AP034|2026-05-10|85|E_CRITICAL|BP 135/86, HR 93, Temp 37.2C||Patient reports steady improvement since the last visit.|Seasonal allergic rhinitis
+A035|U060|U004|AT002|AP035|2026-06-29|58|C_MODERATE|BP 142/75, HR 89, Temp 37.0C||Examination unremarkable. Continue current management.|Mild asthma exacerbation
+A036|U054|U012|AT002|AP036|2026-07-10|55|C_MODERATE|BP 126/75, HR 76, Temp 36.4C||Advised on diet, activity and follow-up in six weeks.|Mechanical lower back pain
+A037|U061|U013|AT002|AP037|2026-08-24|36|B_MILD|BP 128/85, HR 65, Temp 36.5C||Patient reports steady improvement since the last visit.|Hypertension, well controlled
+A038|U062|U020|AT011|AP038|2026-08-23|73|D_SEVERE|BP 135/79, HR 78, Temp 37.2C||Symptoms settling. Medication tolerated without side effects.|Post-operative review, healing well
+A039|U057|U019|AT005|AP039|2026-04-19|68|D_SEVERE|BP 131/72, HR 72, Temp 36.4C||Examination unremarkable. Continue current management.|Type 2 diabetes, stable
+A040|U073|U007|AT004|AP040|2026-07-08|5|A_NORMAL|BP 138/84, HR 78, Temp 37.1C||Examination unremarkable. Continue current management.|Migraine without aura
+A041|U062|U028|AT012|AP041|2026-06-27|87|E_CRITICAL|BP 107/74, HR 90, Temp 36.5C||Examination unremarkable. Continue current management.|Mechanical lower back pain
+A042|U054|U015|AT003|AP042|2026-08-18|10|A_NORMAL|BP 122/77, HR 63, Temp 37.1C||Reviewed results with the patient and answered their questions.|Gastro-oesophageal reflux
+A043|U084|U026|AT010|AP043|2026-04-18|44|C_MODERATE|BP 143/68, HR 69, Temp 36.6C||Symptoms settling. Medication tolerated without side effects.|Post-operative review, healing well
+A044|U062|U006|AT003|AP044|2026-08-27|57|C_MODERATE|BP 142/77, HR 74, Temp 36.4C||Examination unremarkable. Continue current management.|Post-operative review, healing well
+A045|U057|U002|AT009|AP045|2026-09-03|52|C_MODERATE|BP 132/71, HR 77, Temp 36.8C||Patient reports steady improvement since the last visit.|Mechanical lower back pain
+A046|U069|U013|AT002|AP046|2026-06-06|57|C_MODERATE|BP 108/71, HR 80, Temp 37.1C||Patient reports steady improvement since the last visit.|Mechanical lower back pain
+A047|U056|U028|AT012|AP047|2026-08-09|61|D_SEVERE|BP 121/72, HR 75, Temp 37.3C||Examination unremarkable. Continue current management.|Hypertension, well controlled
+A048|U053|U025|AT009|AP048|2026-05-11|18|A_NORMAL|BP 120/69, HR 74, Temp 36.2C||Patient reports steady improvement since the last visit.|Type 2 diabetes, stable
+A049|U085|U004|AT002|AP049|2026-07-30|66|D_SEVERE|BP 115/78, HR 86, Temp 36.3C||Examination unremarkable. Continue current management.|Mild asthma exacerbation
+A050|U057|U013|AT002|AP050|2026-08-02|46|C_MODERATE|BP 138/71, HR 71, Temp 37.4C||Patient reports steady improvement since the last visit.|Post-operative review, healing well
+A051|U062|U016|AT004|AP051|2026-05-31|48|C_MODERATE|BP 132/78, HR 68, Temp 36.6C||Patient reports steady improvement since the last visit.|Iron deficiency anaemia
+A052|U085|U006|AT003|AP052|2026-07-14|10|A_NORMAL|BP 107/67, HR 85, Temp 37.1C||Patient reports steady improvement since the last visit.|Hypertension, well controlled
+A053|U060|U026|AT010|AP053|2026-04-22|51|C_MODERATE|BP 142/88, HR 60, Temp 37.0C||Advised on diet, activity and follow-up in six weeks.|Iron deficiency anaemia
+A054|U053|U024|AT008|AP054|2026-08-09|68|D_SEVERE|BP 131/76, HR 96, Temp 36.3C||Patient reports steady improvement since the last visit.|Gastro-oesophageal reflux
+A055|U066|U012|AT002|AP055|2026-04-23|10|A_NORMAL|BP 143/83, HR 84, Temp 37.4C||Reviewed results with the patient and answered their questions.|Mechanical lower back pain
+A056|U057|U019|AT005|AP056|2026-05-04|45|C_MODERATE|BP 105/88, HR 71, Temp 36.2C||Symptoms settling. Medication tolerated without side effects.|Gastro-oesophageal reflux
+A057|U060|U007|AT004|AP057|2026-06-28|68|D_SEVERE|BP 125/72, HR 66, Temp 37.3C||Patient reports steady improvement since the last visit.|Mechanical lower back pain
+A058|U079|U026|AT010|AP058|2026-05-01|37|B_MILD|BP 105/76, HR 76, Temp 36.7C||Reviewed results with the patient and answered their questions.|Mechanical lower back pain
+A059|U057|U008|AT001|AP059|2026-08-07|24|B_MILD|BP 111/69, HR 67, Temp 36.8C||Examination unremarkable. Continue current management.|Mechanical lower back pain
+A060|U056|U007|AT004|AP060|2026-07-02|13|A_NORMAL|BP 135/65, HR 91, Temp 36.4C||Reviewed results with the patient and answered their questions.|Post-operative review, healing well
+A061|U082|U004|AT002|AP061|2026-05-27|72|D_SEVERE|BP 121/87, HR 72, Temp 37.3C||Advised on diet, activity and follow-up in six weeks.|Post-operative review, healing well
+A062|U056|U015|AT003|AP062|2026-08-27|89|E_CRITICAL|BP 144/65, HR 67, Temp 37.3C||Reviewed results with the patient and answered their questions.|Type 2 diabetes, stable
+A063|U053|U016|AT004|AP063|2026-05-10|18|A_NORMAL|BP 112/81, HR 71, Temp 36.8C||Reviewed results with the patient and answered their questions.|Type 2 diabetes, stable
+A064|U082|U024|AT008|AP064|2026-07-17|82|E_CRITICAL|BP 125/74, HR 76, Temp 37.5C||Reviewed results with the patient and answered their questions.|Migraine without aura
+A065|U057|U017|AT001|AP065|2026-05-02|19|A_NORMAL|BP 121/89, HR 58, Temp 37.0C||Patient reports steady improvement since the last visit.|Migraine without aura
+A066|U060|U008|AT001|AP066|2026-06-03|16|A_NORMAL|BP 125/77, HR 69, Temp 36.8C||Symptoms settling. Medication tolerated without side effects.|Post-operative review, healing well
+A067|U056|U006|AT003|AP067|2026-08-14|37|B_MILD|BP 108/79, HR 76, Temp 36.3C||Symptoms settling. Medication tolerated without side effects.|Type 2 diabetes, stable
+A068|U058|U015|AT003|AP068|2026-08-10|65|D_SEVERE|BP 132/84, HR 81, Temp 37.5C||Patient reports steady improvement since the last visit.|Mild asthma exacerbation
+A069|U060|U030|AT014|AP069|2026-06-18|70|D_SEVERE|BP 120/78, HR 62, Temp 36.7C||Advised on diet, activity and follow-up in six weeks.|Mild asthma exacerbation
+A070|U070|U007|AT004|AP070|2026-08-29|10|A_NORMAL|BP 115/68, HR 78, Temp 36.3C||Reviewed results with the patient and answered their questions.|Iron deficiency anaemia
+A071|U062|U002|AT009|AP071|2026-07-30|58|C_MODERATE|BP 121/81, HR 82, Temp 37.4C||Symptoms settling. Medication tolerated without side effects.|Acute upper respiratory infection
+A072|U061|U017|AT001|AP072|2026-05-11|35|B_MILD|BP 145/68, HR 63, Temp 36.6C||Patient reports steady improvement since the last visit.|Post-operative review, healing well
+A073|U079|U006|AT003|AP073|2026-07-21|43|C_MODERATE|BP 121/80, HR 65, Temp 37.6C||Reviewed results with the patient and answered their questions.|Gastro-oesophageal reflux
+A074|U061|U026|AT010|AP074|2026-08-18|37|B_MILD|BP 123/86, HR 77, Temp 36.4C||Reviewed results with the patient and answered their questions.|Hypertension, well controlled
+A075|U054|U016|AT004|AP075|2026-04-15|29|B_MILD|BP 135/76, HR 87, Temp 37.0C||Advised on diet, activity and follow-up in six weeks.|Post-operative review, healing well
+A076|U072|U020|AT001|AP076|2026-08-10|38|B_MILD|BP 117/72, HR 85, Temp 37.5C||Patient reports steady improvement since the last visit.|Iron deficiency anaemia
+A077|U059|U025|AT009|AP077|2026-07-22|7|A_NORMAL|BP 118/74, HR 69, Temp 36.4C||Patient reports steady improvement since the last visit.|Migraine without aura
+A078|U061|U029|AT013|AP078|2026-08-27|85|E_CRITICAL|BP 120/69, HR 77, Temp 36.9C||Symptoms settling. Medication tolerated without side effects.|Iron deficiency anaemia
+A079|U084|U015|AT003|AP079|2026-07-27|26|B_MILD|BP 121/73, HR 61, Temp 36.7C||Examination unremarkable. Continue current management.|Seasonal allergic rhinitis
+A080|U061|U013|AT002|AP080|2026-08-15|63|D_SEVERE|BP 116/83, HR 91, Temp 36.4C||Symptoms settling. Medication tolerated without side effects.|Type 2 diabetes, stable
+A081|U057|U007|AT004|AP081|2026-08-05|12|A_NORMAL|BP 145/83, HR 84, Temp 37.2C||Patient reports steady improvement since the last visit.|Gastro-oesophageal reflux
+A082|U058|U029|AT013|AP082|2026-05-27|28|B_MILD|BP 120/76, HR 95, Temp 36.8C||Reviewed results with the patient and answered their questions.|Iron deficiency anaemia
+A083|U061|U018|AT005|AP083|2026-09-01|31|B_MILD|BP 124/78, HR 62, Temp 37.6C||Symptoms settling. Medication tolerated without side effects.|Hypertension, well controlled
+A084|U056|U025|AT009|AP084|2026-08-24|46|C_MODERATE|BP 122/66, HR 74, Temp 36.7C||Symptoms settling. Medication tolerated without side effects.|Hypertension, well controlled
+A085|U067|U007|AT004|AP085|2026-06-07|63|D_SEVERE|BP 124/65, HR 73, Temp 37.4C||Examination unremarkable. Continue current management.|Mild asthma exacerbation
+A086|U055|U008|AT001|AP086|2026-09-03|78|D_SEVERE|BP 128/71, HR 85, Temp 37.4C||Symptoms settling. Medication tolerated without side effects.|Hypertension, well controlled
+A087|U056|U029|AT013|AP087|2026-05-20|13|A_NORMAL|BP 132/80, HR 97, Temp 37.5C||Patient reports steady improvement since the last visit.|Mild asthma exacerbation
+A088|U080|U014|AT003|AP088|2026-08-21|79|D_SEVERE|BP 115/71, HR 75, Temp 36.4C||Symptoms settling. Medication tolerated without side effects.|Iron deficiency anaemia
+A089|U056|U027|AT011|AP089|2026-04-17|59|C_MODERATE|BP 134/66, HR 67, Temp 36.6C||Symptoms settling. Medication tolerated without side effects.|Gastro-oesophageal reflux
+A090|U058|U007|AT004|AP090|2026-08-03|64|D_SEVERE|BP 113/67, HR 93, Temp 37.3C||Symptoms settling. Medication tolerated without side effects.|Migraine without aura

@@ -1,0 +1,14 @@
+AT001|General Consultation|D004|80.0|20
+AT002|Cardiology Consultation|D001|180.0|30
+AT003|Orthopaedic Review|D002|150.0|30
+AT004|Paediatric Check-up|D003|110.0|25
+AT005|Emergency Attendance|D005|250.0|45
+AT006|Dental Examination|D008|90.0|30
+AT007|Physiotherapy Session|D009|100.0|45
+AT008|Surgical Consultation|D010|200.0|30
+AT009|Antenatal Review|D011|170.0|30
+AT010|Skin Assessment|D012|120.0|20
+AT011|Eye Examination|D013|130.0|25
+AT012|Mental Health Session|D014|160.0|50
+AT013|ENT Consultation|D015|140.0|25
+AT014|Urology Consultation|D016|165.0|30

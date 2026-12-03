@@ -1,0 +1,8 @@
+CG001|U053|Ali Mansour|Spouse|+60142916345|true|true
+CG002|U054|Nadia Haddad|Daughter|+60142875622|true|false
+CG003|U055|Sami Khalil|Father|+60142832046|true|true
+CG004|U056|Iman Nasser|Mother|+60142625441|true|false
+CG005|U057|Ayman Aziz|Son|+60142980639|true|true
+CG006|U058|Dana Rahman|Sister|+60142164421|true|false
+CG007|U059|Yasmin Saleh|Spouse|+60142318535|true|true
+CG008|U060|Sana Yousef|Daughter|+60142069513|true|false
