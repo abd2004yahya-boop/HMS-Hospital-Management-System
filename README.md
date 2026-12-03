@@ -14,6 +14,16 @@ All data is stored in plain-text files, so the system runs without a database se
 
 ![Hospital overview](docs/screenshots/hospital-overview.png)
 
+## Demo accounts
+
+The project ships with demonstration data only. Use these accounts to explore each role:
+
+| Role | Username | Password |
+|---|---|---|
+| System Administrator | `admin` | `admin123` |
+| Medical Manager | `yaya` | `yaya123` |
+| Doctor | `ahmed` | `ahmed123` |
+
 ## Features
 
 
