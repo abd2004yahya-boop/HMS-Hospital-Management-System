@@ -1,4 +1,4 @@
-<img width="701" height="220" alt="image" src="https://github.com/user-attachments/assets/542ae1f3-624c-4448-b311-77609477a325" /># Hospital Management System (HMS)
+# Hospital Management System (HMS)
 
 A desktop Hospital Management System written in **Java (Swing)**. It supports the day-to-day work of a hospital — appointments, patient records, clinical workflows, wards and beds, billing, reporting and staff administration — with **role-based access control (RBAC)** so every user only sees the screens that belong to their role.
 
